@@ -1,0 +1,9 @@
+roll no->1
+name->sarini
+percentage->100.00
+roll no->2
+name->bava
+percentage->99.00
+roll no->3
+name->meena
+percentage->98.00

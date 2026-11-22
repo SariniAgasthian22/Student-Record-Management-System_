@@ -1,0 +1,13 @@
+CC = gcc
+CFLAGS = -Wall
+TARGET = student
+OBJS = main.o stud_add.o stud_del.o stud_mod.o stud_save.o stud_load.o stud_sort.o stud_exit.o
+
+$(TARGET): $(OBJS)
+	$(CC) $(CFLAGS) -o $(TARGET) $(OBJS)
+
+%.o:%.c header.h
+	$(CC) $(CFLAGS) -c $<
+
+clean:
+	rm -f $(OBJS) $(TARGET)
